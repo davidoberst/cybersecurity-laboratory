@@ -1,0 +1,14 @@
+#iniciar adb shell
+
+adb shell
+
+#cambiar a root 
+
+su 
+
+#ejecutar el servidor de frida 
+
+/data/local/tmp/frida-server &
+
+
+
