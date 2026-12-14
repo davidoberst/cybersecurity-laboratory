@@ -11,4 +11,6 @@ su
 /data/local/tmp/frida-server &
 
 
+#ejecutar scripts a un apquete de android con frida
 
+frida -U -f com.package -l bypass.js
